@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply h-full;
+  }
+  
+  body {
+    @apply bg-gray-900 text-white font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-3 px-6 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-600 hover:bg-gray-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .definition-popup {
+    @apply absolute z-50 bg-gray-800 border border-gray-600 rounded-lg p-3 shadow-lg max-w-xs text-sm;
+  }
+  
+  .flowchart-node {
+    @apply relative px-4 py-3 bg-gray-700 border-2 border-gray-600 rounded-lg text-center transition-all duration-500;
+  }
+  
+  .flowchart-node.active {
+    @apply bg-primary-600 border-primary-500 animate-glow;
+  }
+  
+  .flowchart-arrow {
+    @apply text-gray-500 text-2xl;
+  }
+  
+  .flowchart-arrow.active {
+    @apply text-primary-500;
+  }
+}
